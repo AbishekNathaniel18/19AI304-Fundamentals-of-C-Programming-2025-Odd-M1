@@ -85,7 +85,6 @@ Thus, the program was implemented and executed successfully, and the required ou
 int main()
 {
     const int DAYS = 7;
-
     printf("Value of macro constant PI      : %.5f\n", PI);
     printf("Value of constant variable DAYS : %d\n", DAYS);
     return 0;
@@ -130,7 +129,6 @@ int main()
     float height = 5.9f;
     double pi = 3.141592653589793;
     char grade = 'A';
-
     printf("Integer value   : %d\n", age);
     printf("Float value     : %.2f\n", height);
     printf("Double value    : %.15lf\n", pi);
@@ -190,14 +188,12 @@ Thus, the program was implemented and executed successfully, and the required ou
 int main()
 {
     int a, b;
-
     printf("Enter two integers: ");
     if (scanf("%d %d", &a, &b) != 2)
     {
         printf("Invalid input\n");
         return 1;
     }
-
     printf("\n--- Arithmetic Operations ---\n");
     printf("Sum (a + b)        : %d\n", a + b);
     printf("Difference (a - b) : %d\n", a - b);
@@ -211,7 +207,6 @@ int main()
     {
         printf("Division and remainder are not possible when b = 0\n");
     }
-
     printf("\n--- Bitwise Operations ---\n");
     printf("AND (a & b)          : %d\n", a & b);
     printf("OR (a | b)           : %d\n", a | b);
@@ -280,17 +275,14 @@ Thus, the program was implemented and executed successfully, and the required ou
 int main()
 {
     char ch;
-
     printf("Enter a character: ");
     scanf("%c", &ch);
-
     (ch >= '0' && ch <= '9') ? printf("Digit\n") :
     ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) ?
         ((ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
           ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U')
             ? printf("Vowel\n") : printf("Consonant\n"))
         : printf("Special Symbol\n");
-
     return 0;
 }
 
