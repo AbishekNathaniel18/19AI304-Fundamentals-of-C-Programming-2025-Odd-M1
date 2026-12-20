@@ -78,7 +78,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
-
+```c
 #include <stdio.h>
 #define PI 3.14159
 
@@ -89,6 +89,7 @@ int main()
     printf("Value of constant variable DAYS : %d\n", DAYS);
     return 0;
 }
+```
 
 # Output:
 
@@ -120,7 +121,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
-
+```c
 #include <stdio.h>
 
 int main()
@@ -129,12 +130,15 @@ int main()
     float height = 5.9f;
     double pi = 3.141592653589793;
     char grade = 'A';
+
     printf("Integer value   : %d\n", age);
     printf("Float value     : %.2f\n", height);
     printf("Double value    : %.15lf\n", pi);
     printf("Character value : %c\n", grade);
+
     return 0;
 }
+```
 
 # Output:
 
@@ -182,22 +186,25 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
-
+```c
 #include <stdio.h>
 
 int main()
 {
     int a, b;
+
     printf("Enter two integers: ");
     if (scanf("%d %d", &a, &b) != 2)
     {
         printf("Invalid input\n");
         return 1;
     }
+
     printf("\n--- Arithmetic Operations ---\n");
     printf("Sum (a + b)        : %d\n", a + b);
     printf("Difference (a - b) : %d\n", a - b);
     printf("Product (a * b)    : %d\n", a * b);
+
     if (b != 0)
     {
         printf("Quotient (a / b)   : %d\n", a / b);
@@ -207,6 +214,7 @@ int main()
     {
         printf("Division and remainder are not possible when b = 0\n");
     }
+
     printf("\n--- Bitwise Operations ---\n");
     printf("AND (a & b)          : %d\n", a & b);
     printf("OR (a | b)           : %d\n", a | b);
@@ -215,9 +223,10 @@ int main()
     printf("Right shift (a >> b) : %d\n", a >> b);
     printf("NOT of a (~a)        : %d\n", ~a);
     printf("NOT of b (~b)        : %d\n", ~b);
+
     return 0;
 }
-
+```
 # Output:
 
 <img width="1848" height="903" alt="image" src="https://github.com/user-attachments/assets/685a6f49-233a-4a14-aecc-a16112a692f0" />
