@@ -278,22 +278,28 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
-
+```c
 #include <stdio.h>
 
 int main()
 {
     char ch;
+
     printf("Enter a character: ");
     scanf("%c", &ch);
+
     (ch >= '0' && ch <= '9') ? printf("Digit\n") :
     ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) ?
         ((ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
           ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U')
             ? printf("Vowel\n") : printf("Consonant\n"))
         : printf("Special Symbol\n");
+
     return 0;
 }
+```
+
+
 
 # Output:
 
