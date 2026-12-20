@@ -33,13 +33,13 @@ To build a C program that prints integer, float,character, and string literals o
 ##include <stdio.h>
 
 ##int main()
-{
-    printf("Integer literal   : %d, Size: %zu bytes\n", 10, sizeof(10));
-    printf("Float literal     : %.2f, Size: %zu bytes\n", 3.14f, sizeof(3.14f));
-    printf("Character literal : %c, Size: %zu bytes\n", 'A', sizeof('A'));
-    printf("String literal    : %s, Size: %zu bytes\n", "Hello C", sizeof("Hello C"));
-    return 0;
-}
+##{
+    ##printf("Integer literal   : %d, Size: %zu bytes\n", 10, sizeof(10));
+    ##printf("Float literal     : %.2f, Size: %zu bytes\n", 3.14f, sizeof(3.14f));
+    ##printf("Character literal : %c, Size: %zu bytes\n", 'A', sizeof('A'));
+    ##printf("String literal    : %s, Size: %zu bytes\n", "Hello C", sizeof("Hello C"));
+    ##return 0;
+##}
 
 # Output:
 
